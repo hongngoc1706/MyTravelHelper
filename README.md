@@ -2,6 +2,8 @@
 
 Ứng dụng Streamlit phân tích văn bản du lịch bằng các mô hình Hugging Face **miễn phí chạy cục bộ trên CPU**.
 
+**Bản chạy trực tuyến:** https://mytravel-assistant-ngoc.streamlit.app
+
 | Chức năng | Mô hình |
 |-----------|---------|
 | Cảm xúc đánh giá (tích cực / trung lập / tiêu cực) | `cardiffnlp/twitter-xlm-roberta-base-sentiment` |
