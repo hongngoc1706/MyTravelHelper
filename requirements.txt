@@ -1,0 +1,9 @@
+# Dùng bản torch chỉ chạy CPU (nhẹ hơn nhiều so với bản CUDA)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0
+transformers==4.57.6
+huggingface_hub>=0.34,<1.0
+sentencepiece>=0.2.0
+protobuf>=4.25
+streamlit>=1.40
+pandas>=2.0
